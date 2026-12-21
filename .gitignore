@@ -1,0 +1,61 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Large datasets and model artifacts
+dataset/
+models/
+*.h5
+*.keras
+*.pkl
+*.joblib
+*.ckpt
+*.pt
+*.pth
+
+# Generated outputs
+outputs/
+
+# Unrelated Dosimeter project and associated data
+documents/
+
+# Unrelated documents
+2019-20_Part-2_merged.pdf
+copyrights.pdf
+
+# Verification archives and temporary staging
+*.zip
+metrics_verification/
+section3_verification_stage/
+
+# Research backups
+**/*backup*
+*.backup*
+
+# Large generated prediction arrays
+results/research/lstm/**/y_pred.npy
+results/research/lstm/**/y_true.npy
